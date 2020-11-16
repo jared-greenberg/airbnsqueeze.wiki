@@ -1,0 +1,22 @@
+# Front End Routes
+- `/`
+    - Splash
+    - SearchNav
+        - CalendarComponent
+    - Footer
+- `/login`
+    - SessionComponent (modal)
+- `/signup`
+    - NewUserComponent (modal)
+- `/listings/?` (query filter)
+    - GoogleMapComponent
+    - ListingIndex
+        - ListingIndex Item
+- `/listings/:listing_id`
+    - ImagesComponent
+    - BookingForm (sticky)  
+        - CalendarComponent
+    - ReviewsIndex
+    - GoogleMapComponent
+- `/listings/:listing_id/review`
+    - ReviewForm
