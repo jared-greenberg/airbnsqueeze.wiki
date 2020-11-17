@@ -6,12 +6,15 @@
 |---|---|---|
 | `id` | integer | not null, primary key|
 | `email` | string | not null, unique(index)  |
+| `first_name` | string | not null |
+| `last_name` | string | not null |
 | `password_digest`  | string  |  not null  |
 | `session_token`  | string  | not null, unique(index) |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
-| `created-at` | datetime | not null |
-| `updated-at` | datetime | not null |
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null |
+
 
 ***
 
@@ -24,10 +27,11 @@
 | `city` | string | not null |
 | `latitude` | float | not null |
 | `longitude` | float | not null |
+| `title` | string | not null |
 | `description` | text | not null |
 | `capacity` | integer | not null, >= 1|
-|`created-at`| datetime | not null |
-|`updated-at`| datetime | not null |
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null |
 
 _Associations_:
 - belongs_to `owner` (foreign key `owner_id` to users)
@@ -46,8 +50,8 @@ _Associations_:
 | `end_date` | date | not null |
 | `num_guests` | integer | not null, >= 1 |
 | `status` | boolean | not null, default(false) |
-|`created-at`| datetime | not null |
-|`updated-at`| datetime | not null |
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null |
 
 _Associations_:
 - belongs_to `listing` (foreign key `listing_id` to listings)
@@ -66,8 +70,8 @@ _Associations_:
 | `author_id` | integer | not null, foreign key(index)|
 | `body` | text | not null |
 | `rating` | integer | not null |
-|`created-at`| datetime | not null |
-|`updated-at`| datetime | not null |
+|`created_at`| datetime | not null |
+|`updated_at`| datetime | not null |
 
 _Associations_:
 - belongs_to `booking` (foreign key `booking_id` to bookings)
