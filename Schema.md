@@ -30,6 +30,7 @@
 | `title` | string | not null |
 | `description` | text | not null |
 | `capacity` | integer | not null, >= 1|
+| `price` | float | not null|
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null |
 
@@ -37,6 +38,7 @@ _Associations_:
 - belongs_to `owner` (foreign key `owner_id` to users)
 - has_many `reviews` (through `bookings` source `review`)
 - has_many `bookings` (foreign key `listing_id` to bookings)
+- has_many_attached `photos` (via Active Storage)
 
 ***
 
@@ -49,6 +51,7 @@ _Associations_:
 | `start_date`  | date | not null  |
 | `end_date` | date | not null |
 | `num_guests` | integer | not null, >= 1 |
+| `total_cost` | float | not null |
 | `status` | boolean | not null, default(false) |
 |`created_at`| datetime | not null |
 |`updated_at`| datetime | not null |
@@ -57,7 +60,7 @@ _Associations_:
 - belongs_to `listing` (foreign key `listing_id` to listings)
 - belongs_to `renter` (foreign key `renter_id` to users)
 - has_many `review` (foreign key `booking_id` to reviews) 
-- has_one `owner` (through `listing`, source `owner`)
+- has_one `host` (through `listing`, source `owner`)
 
 
 ***
