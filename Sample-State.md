@@ -57,17 +57,14 @@
       }
     },
     ui: {
-      loading: true/false,
-      modal: true/false
+      modal: "login"
+      query: {location: "Ithaca, NY", startDate: null, endDate: null, numGuests: 3}
     },
     errors: {
-      signIn: ['The username/password you entered is incorrect.'],
-      signUp: ['Your password must be at least 8 characters', 'Looks like you already have an account with us'],
-      rating: ['You must give your review a rating.']
-      
+      session: ['The username/password you entered is incorrect', 'Your password must be at least 8 characters', 'Looks like you already have an account with us'],
     },
     session: {
-      currentUserId: 2
+      id: 2
     }
   }
 ```
