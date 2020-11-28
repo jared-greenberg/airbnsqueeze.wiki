@@ -1,22 +1,26 @@
 # Front End Routes
 - `/`
+    - ModalComponent (on every route)
+        - LogInForm and SignUpForm
+        - ReviewForm (add or edit)
+        - CancelBooking confirmation
     - Splash
-    - SearchNav
+    - SearchForm
         - CalendarComponent
-    - Footer
-- `/login`
-    - SessionComponent (modal)
-- `/signup`
-    - NewUserComponent (modal)
-- `/listings/?` (query filter)
+        - Number of Guests DropDown
+    - Footer 
+(Non Splash NavBar with the SearchForm on all other routes)
+- `/listings/`
+    - Amenities
     - GoogleMapComponent
     - ListingIndex
-        - ListingIndex Item
-- `/listings/:listing_id`
-    - ImagesComponent
+        - ListingIndexItem
+- `/listings/:listingId`
     - BookingForm (sticky)  
         - CalendarComponent
     - ReviewsIndex
     - GoogleMapComponent
-- `/listings/:listing_id/review`
-    - ReviewForm
+- `/users/:userId/bookings`
+    - BookingIndex
+        - BookingIndexItem
+            - Access to ReviewForms
