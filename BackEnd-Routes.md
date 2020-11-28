@@ -3,7 +3,7 @@
 - `GET /  StaticPagesController#root`
 ## API Endpoints
 ### `users`  
-- `GET /api/users` - reference names/info for hosts/reviewers/current user  
+- `GET /api/users/:id` - reference names/info for hosts/reviewers/current user  
 - `POST /api/users` - when a user signs up  
 ### `session`  
 - `POST /api/session` - when already created user signs in  
@@ -14,10 +14,13 @@
 ### `bookings`  
 - `POST /api/listings/:listing_id/bookings` - make a booking from the listing page  
 - `GET /api/users/:user_id/bookings` - obtain info about all of the bookings from current user
+- `DELETE /api/bookings/:id` - user can delete/cancel an upcoming booking
 ### `reviews`
-- `POST /api/listings/:listing_id/reviews` - make a review on the listing page  
+- `POST /api/bookings/:booking_id/reviews` - user can add a review from their past bookings page
+- `GET /api/reviews/:id` - review will be fetched directly for editing purposes
+- `PATCH /api/bookings/:booking_id/reviews/:id` - reviews can be edited
 - `DELETE /api/reviews/:id` - user can remove their review  
-- the `GET` equivalent will be taken care by the `GET` for an individual listing
+- the "index" of reviews per listing is fetched along with the listing show action
 
 
 
