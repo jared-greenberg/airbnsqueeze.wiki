@@ -57,7 +57,7 @@
       }
     },
     ui: {
-      modal: "login"
+      modal: "login",
       query: {location: "Ithaca, NY", startDate: null, endDate: null, numGuests: 3}
     },
     errors: {
