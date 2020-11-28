@@ -21,9 +21,10 @@ Timeline: Nov 20, 2020 (2 days)
 Timeline: Nov 22, 2020 (2.5 days)
 - Allow user to search listings by location, dates (from calendar) and guests from all screens
 - Display listing basic info and locations on map from search results
-### 6. Reviews (or Messaging with Host?)
+### 6. Reviews
 Timeline: Nov 25, 2020 (1 day)
-- Allow user to review stay (only if they have an active/past booking for the listing)
+- Allow user to review stay/booking (only if they have an active/past booking for the listing)
+- User can also edit and or delete review from their past bookings
 - Have reviews and data appear on listing page
 ### 7. README 
 Timeline: Nov 26, 2020 (0.5 days)
