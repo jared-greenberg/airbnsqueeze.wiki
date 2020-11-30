@@ -16,43 +16,65 @@
         }
       },
       listings: {
-        9: {
-          id: 9,
-          ownerId: 1,
-          address: "12 Mockingbird Lane",
-          city: "Woodstock, NY",
-          latitude: 42.039232,
-          longitude: -74.132119,
+        1: {
+          id: 1,
+          ownerId: 2,
+          city: "Ithaca, NY",
+          latitude: 42.423619,
+          longitude: -76.503692,
+          title: "Zen House In Nature"
           description: "Get off the grid and enjoy peace in nature.",
-          capacity: 3
+          capacity: 2,
+          photoURLs: [...],
+          amenities: [1, 2, 3],
+          price: 75
         }
         12: {
-          id: 9,
-          ownerId: 1,
-          address: "14 Abbey Road",
-          city: "Woodstock, NY",
-          latitude: 42.044100,  
-          longitude: -74.154460,
-          description: "The perfect intimate weekend getaway.",
-          capacity: 2
+          id: 12,
+          ownerId: 11,
+          city: "Santa Cruz, CA",
+          latitude: 36.953182,
+          longitude: -122.038268,
+          title: "Parked on the Beach"
+          description: "Enjoy great views from right outside your tiny window",
+          capacity: 4,
+          photoURLs: [...],
+          amenities: [7, 6, 3, 2, 4, 1],
+          price: 165
         }
       },
       bookings: {
-        72: {
-          id: 72,
-          listingId: 1,
-          renterId: 2,
-          startDate: '2020-08-20',
-          endDate: '2020-08-23',
-          numGuests: 2
+        61: {
+          id: 61,
+          listingId: 17,
+          renterId: 1,
+          startDate: '2018-04-14',
+          endDate: '2018-04-17',
+          hostName: "Lou",
+          reviewId: 60
         }
       },
       reviews: {
-        45: {
-          id: 45,
-          bookingId: 72, 
+        23: {
+          id: 23,
+          authorId: 13,
+          authorName: "Tierra",
+          bookingId: 23, 
           body: "The place was kept sparkling clean upon arrival.",
-          rating: 5
+          rating: 4,
+          updatedAt: '2018-12-19'
+        }
+      },
+      amenities: {
+        1: {
+          id: 1,
+          name: "Air conditioning",
+          iconPath: "fas fa-snowflake"
+        },
+        5: {
+          id: 5,
+          name: "Solar Power",
+          iconPath: "fas fa-sun"
         }
       }
     },
@@ -61,7 +83,8 @@
       query: {location: "Ithaca, NY", startDate: null, endDate: null, numGuests: 3}
     },
     errors: {
-      session: ['The username/password you entered is incorrect', 'Your password must be at least 8 characters', 'Looks like you already have an account with us'],
+      session: {first_name: ["First name is required."], password: ["Password is required (minimum 8 characters)."] },
+      booking: {start_date: ["You must choose a start and end date"], base: ["There is a booking conflict. Please try other dates."]}
     },
     session: {
       id: 2
