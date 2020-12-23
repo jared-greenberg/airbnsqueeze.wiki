@@ -22,7 +22,7 @@
           city: "Ithaca, NY",
           latitude: 42.423619,
           longitude: -76.503692,
-          title: "Zen House In Nature"
+          title: "Zen House In Nature",
           description: "Get off the grid and enjoy peace in nature.",
           capacity: 2,
           photoURLs: [...],
@@ -35,7 +35,7 @@
           city: "Santa Cruz, CA",
           latitude: 36.953182,
           longitude: -122.038268,
-          title: "Parked on the Beach"
+          title: "Parked on the Beach",
           description: "Enjoy great views from right outside your tiny window",
           capacity: 4,
           photoURLs: [...],
