@@ -28,7 +28,7 @@
           photoURLs: [...],
           amenities: [1, 2, 3],
           price: 75
-        }
+        },
         12: {
           id: 12,
           ownerId: 11,
